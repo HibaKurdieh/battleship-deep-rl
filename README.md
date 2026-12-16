@@ -71,6 +71,21 @@ Several experiments were conducted to improve training performance:
 
 The final model uses a fixed learning rate, as learning rate decay did not improve performance in the comparison experiment.
 
+## Project Diagrams
+
+### Project Overview
+
+![Project Overview](diagrams/Project_Overview.png)
+
+### DQN Architecture and Training
+
+![DQN Architecture](diagrams/DQN_Architecture_and_Training.png)
+
+### Training Lifecycle
+
+![Training Lifecycle](diagrams/Training_Lifecycle.png)
+
+
 ## Installation
 
 `pip install -r requirements.txt`
